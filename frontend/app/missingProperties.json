@@ -79,13 +79,19 @@
     "module": "aws-apigateway",
     "name": "CfnAuthorizer",
     "missingProps": [
-      "authType"
+      "authType",
+      "jwtConfiguration"
     ],
     "missingPropsDetailed": [
       {
         "path": "authType",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-apigateway-authorizer.html#cfn-apigateway-authorizer-authtype"
+      },
+      {
+        "path": "jwtConfiguration",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-apigateway-authorizer.html#cfn-apigateway-authorizer-jwtconfiguration"
       }
     ]
   },
@@ -1306,6 +1312,8 @@
       "interceptorConfigurations.inputConfiguration",
       "interceptorConfigurations.interceptionPoints",
       "interceptorConfigurations.interceptor",
+      "interceptorConfigurations.responseInterceptionMode",
+      "interceptorConfigurations.responseStreamingConfiguration",
       "protocolConfiguration.mcp",
       "wafConfiguration"
     ],
@@ -1334,6 +1342,16 @@
         "path": "interceptorConfigurations.interceptor",
         "confidence": "low",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gateway-gatewayinterceptorconfiguration.html#cfn-bedrockagentcore-gateway-gatewayinterceptorconfiguration-interceptor"
+      },
+      {
+        "path": "interceptorConfigurations.responseInterceptionMode",
+        "confidence": "low",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gateway-gatewayinterceptorconfiguration.html#cfn-bedrockagentcore-gateway-gatewayinterceptorconfiguration-responseinterceptionmode"
+      },
+      {
+        "path": "interceptorConfigurations.responseStreamingConfiguration",
+        "confidence": "low",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gateway-gatewayinterceptorconfiguration.html#cfn-bedrockagentcore-gateway-gatewayinterceptorconfiguration-responsestreamingconfiguration"
       },
       {
         "path": "protocolConfiguration.mcp",
@@ -1480,6 +1498,32 @@
         "path": "filesystemConfigurations",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-filesystemconfigurations"
+      }
+    ]
+  },
+  {
+    "module": "aws-certificatemanager",
+    "name": "CfnCertificate",
+    "missingProps": [
+      "certificateUsage",
+      "rootHierarchyType"
+    ],
+    "missingPropsDetailed": [
+      {
+        "path": "certificateUsage",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-certificateusage"
+      },
+      {
+        "path": "rootHierarchyType",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-certificatemanager-certificate.html#cfn-certificatemanager-certificate-roothierarchytype"
+      }
+    ],
+    "excludedProps": [
+      {
+        "prop": "tags",
+        "reason": "Taggable resources are configured via Tags.of(scope) / TagManager, not constructor props"
       }
     ]
   },
@@ -2074,6 +2118,7 @@
     "name": "CfnUserPool",
     "missingProps": [
       "adminCreateUserConfig.unusedAccountValidityDays",
+      "dcrConfiguration",
       "emailAuthenticationMessage",
       "emailAuthenticationSubject",
       "issuerConfiguration",
@@ -2111,6 +2156,11 @@
         "path": "adminCreateUserConfig.unusedAccountValidityDays",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpool-admincreateuserconfig.html#cfn-cognito-userpool-admincreateuserconfig-unusedaccountvaliditydays"
+      },
+      {
+        "path": "dcrConfiguration",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-dcrconfiguration"
       },
       {
         "path": "emailAuthenticationMessage",
@@ -3368,10 +3418,12 @@
       "vpnTunnelOptionsSpecifications.enableTunnelLifecycleControl",
       "vpnTunnelOptionsSpecifications.ikeVersions",
       "vpnTunnelOptionsSpecifications.logOptions",
+      "vpnTunnelOptionsSpecifications.phase1AdditionalKeyExchanges",
       "vpnTunnelOptionsSpecifications.phase1DhGroupNumbers",
       "vpnTunnelOptionsSpecifications.phase1EncryptionAlgorithms",
       "vpnTunnelOptionsSpecifications.phase1IntegrityAlgorithms",
       "vpnTunnelOptionsSpecifications.phase1LifetimeSeconds",
+      "vpnTunnelOptionsSpecifications.phase2AdditionalKeyExchanges",
       "vpnTunnelOptionsSpecifications.phase2DhGroupNumbers",
       "vpnTunnelOptionsSpecifications.phase2EncryptionAlgorithms",
       "vpnTunnelOptionsSpecifications.phase2IntegrityAlgorithms",
@@ -3469,6 +3521,11 @@
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-logoptions"
       },
       {
+        "path": "vpnTunnelOptionsSpecifications.phase1AdditionalKeyExchanges",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-phase1additionalkeyexchanges"
+      },
+      {
         "path": "vpnTunnelOptionsSpecifications.phase1DhGroupNumbers",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-phase1dhgroupnumbers"
@@ -3487,6 +3544,11 @@
         "path": "vpnTunnelOptionsSpecifications.phase1LifetimeSeconds",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-phase1lifetimeseconds"
+      },
+      {
+        "path": "vpnTunnelOptionsSpecifications.phase2AdditionalKeyExchanges",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpnconnection-vpntunneloptionsspecification.html#cfn-ec2-vpnconnection-vpntunneloptionsspecification-phase2additionalkeyexchanges"
       },
       {
         "path": "vpnTunnelOptionsSpecifications.phase2DhGroupNumbers",
@@ -3951,13 +4013,25 @@
     "module": "aws-ec2-alpha",
     "name": "CfnVPCPeeringConnection",
     "missingProps": [
-      "assumeRoleRegion"
+      "assumeRoleRegion",
+      "peerVpcPeeringConnectionOptions",
+      "vpcPeeringConnectionOptions"
     ],
     "missingPropsDetailed": [
       {
         "path": "assumeRoleRegion",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-assumeroleregion"
+      },
+      {
+        "path": "peerVpcPeeringConnectionOptions",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-peervpcpeeringconnectionoptions"
+      },
+      {
+        "path": "vpcPeeringConnectionOptions",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcpeeringconnection.html#cfn-ec2-vpcpeeringconnection-vpcpeeringconnectionoptions"
       }
     ],
     "excludedProps": [
@@ -6125,16 +6199,10 @@
     "module": "aws-lambda",
     "name": "CfnFunction",
     "missingProps": [
-      "durableConfig.kmsKeyArn",
       "runtimeConfig",
       "snapStart.applyOn"
     ],
     "missingPropsDetailed": [
-      {
-        "path": "durableConfig.kmsKeyArn",
-        "confidence": "high",
-        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-lambda-function-durableconfig.html#cfn-lambda-function-durableconfig-kmskeyarn"
-      },
       {
         "path": "runtimeConfig",
         "confidence": "high",
@@ -6673,6 +6741,7 @@
     "missingProps": [
       "dashManifests.audioTimelinePattern",
       "dashManifests.availabilityStartTimeConfiguration",
+      "dashManifests.bandwidthReportingMode",
       "dashManifests.baseUrls",
       "dashManifests.compactness",
       "dashManifests.drmSignaling",
@@ -6730,6 +6799,11 @@
         "path": "dashManifests.availabilityStartTimeConfiguration",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediapackagev2-originendpoint-dashmanifestconfiguration.html#cfn-mediapackagev2-originendpoint-dashmanifestconfiguration-availabilitystarttimeconfiguration"
+      },
+      {
+        "path": "dashManifests.bandwidthReportingMode",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediapackagev2-originendpoint-dashmanifestconfiguration.html#cfn-mediapackagev2-originendpoint-dashmanifestconfiguration-bandwidthreportingmode"
       },
       {
         "path": "dashManifests.baseUrls",
@@ -7815,15 +7889,65 @@
   },
   {
     "module": "aws-route53",
+    "name": "CfnHealthCheck",
+    "missingProps": [
+      "healthCheckConfig.endpointType",
+      "healthCheckConfig.healthCheckSourceId"
+    ],
+    "missingPropsDetailed": [
+      {
+        "path": "healthCheckConfig.endpointType",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-healthcheck-healthcheckconfig.html#cfn-route53-healthcheck-healthcheckconfig-endpointtype"
+      },
+      {
+        "path": "healthCheckConfig.healthCheckSourceId",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-healthcheck-healthcheckconfig.html#cfn-route53-healthcheck-healthcheckconfig-healthchecksourceid"
+      }
+    ],
+    "excludedProps": [
+      {
+        "prop": "healthCheckTags",
+        "reason": "Taggable resources are configured via Tags.of(scope) / TagManager, not constructor props"
+      }
+    ]
+  },
+  {
+    "module": "aws-route53",
     "name": "CfnHostedZone",
     "missingProps": [
-      "delegationSetId"
+      "delegationSetId",
+      "hostedZoneConfig.hostedZoneTier",
+      "hostedZoneFeatures.changeGuardrails",
+      "hostedZoneFeatures.changeHistory",
+      "hostedZoneFeatures.enablePublicDnsFallback"
     ],
     "missingPropsDetailed": [
       {
         "path": "delegationSetId",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-hostedzone.html#cfn-route53-hostedzone-delegationsetid"
+      },
+      {
+        "path": "hostedZoneConfig.hostedZoneTier",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzoneconfig.html#cfn-route53-hostedzone-hostedzoneconfig-hostedzonetier"
+      },
+      {
+        "path": "hostedZoneFeatures.changeGuardrails",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzonefeatures.html#cfn-route53-hostedzone-hostedzonefeatures-changeguardrails"
+      },
+      {
+        "path": "hostedZoneFeatures.changeHistory",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzonefeatures.html#cfn-route53-hostedzone-hostedzonefeatures-changehistory"
+      },
+      {
+        "path": "hostedZoneFeatures.enablePublicDnsFallback",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzonefeatures.html#cfn-route53-hostedzone-hostedzonefeatures-enablepublicdnsfallback"
       }
     ],
     "excludedProps": [
@@ -7837,11 +7961,17 @@
     "module": "aws-route53",
     "name": "CfnRecordSet",
     "missingProps": [
+      "azAffinity",
       "cidrRoutingConfig.collectionId",
       "cidrRoutingConfig.locationName",
       "hostedZoneName"
     ],
     "missingPropsDetailed": [
+      {
+        "path": "azAffinity",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-recordset.html#cfn-route53-recordset-azaffinity"
+      },
       {
         "path": "cidrRoutingConfig.collectionId",
         "confidence": "low",
@@ -7920,6 +8050,7 @@
     "name": "CfnBucket",
     "missingProps": [
       "analyticsConfigurations",
+      "defaultStorageClass",
       "lifecycleConfiguration.rules.noncurrentVersionExpirationInDays",
       "lifecycleConfiguration.rules.noncurrentVersionTransition",
       "lifecycleConfiguration.rules.transition",
@@ -7936,6 +8067,11 @@
         "path": "analyticsConfigurations",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-bucket.html#cfn-s3-bucket-analyticsconfigurations"
+      },
+      {
+        "path": "defaultStorageClass",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-bucket.html#cfn-s3-bucket-defaultstorageclass"
       },
       {
         "path": "lifecycleConfiguration.rules.noncurrentVersionExpirationInDays",
@@ -8088,6 +8224,7 @@
     "name": "CfnEndpointConfig",
     "missingProps": [
       "asyncInferenceConfig",
+      "crossRegionTrafficConfig",
       "dataCaptureConfig",
       "enableNetworkIsolation",
       "executionRoleArn",
@@ -8111,6 +8248,11 @@
         "path": "asyncInferenceConfig",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-endpointconfig.html#cfn-sagemaker-endpointconfig-asyncinferenceconfig"
+      },
+      {
+        "path": "crossRegionTrafficConfig",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-endpointconfig.html#cfn-sagemaker-endpointconfig-crossregiontrafficconfig"
       },
       {
         "path": "dataCaptureConfig",
@@ -8258,6 +8400,26 @@
       {
         "prop": "tags",
         "reason": "Taggable resources are configured via Tags.of(scope) / TagManager, not constructor props"
+      }
+    ]
+  },
+  {
+    "module": "aws-scheduler",
+    "name": "CfnSchedule",
+    "missingProps": [
+      "target.eventBridgePutEventsV2Parameters",
+      "target.eventBridgePutRawEventsParameters"
+    ],
+    "missingPropsDetailed": [
+      {
+        "path": "target.eventBridgePutEventsV2Parameters",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-target.html#cfn-scheduler-schedule-target-eventbridgeputeventsv2parameters"
+      },
+      {
+        "path": "target.eventBridgePutRawEventsParameters",
+        "confidence": "high",
+        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-target.html#cfn-scheduler-schedule-target-eventbridgeputraweventsparameters"
       }
     ]
   },
