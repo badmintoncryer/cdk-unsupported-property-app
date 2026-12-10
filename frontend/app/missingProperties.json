@@ -1749,14 +1749,12 @@
     "missingProps": [
       "actionConfiguration",
       "dimensions",
-      "evaluationWindow",
       "extendedStatistic",
       "metricName",
       "metrics",
       "namespace",
       "statistic",
-      "unit",
-      "warmUpConfiguration"
+      "unit"
     ],
     "missingPropsDetailed": [
       {
@@ -1768,11 +1766,6 @@
         "path": "dimensions",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-alarm.html#cfn-cloudwatch-alarm-dimensions"
-      },
-      {
-        "path": "evaluationWindow",
-        "confidence": "high",
-        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-alarm.html#cfn-cloudwatch-alarm-evaluationwindow"
       },
       {
         "path": "extendedStatistic",
@@ -1803,11 +1796,6 @@
         "path": "unit",
         "confidence": "high",
         "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-alarm.html#cfn-cloudwatch-alarm-unit"
-      },
-      {
-        "path": "warmUpConfiguration",
-        "confidence": "high",
-        "docLink": "http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-alarm.html#cfn-cloudwatch-alarm-warmupconfiguration"
       }
     ],
     "excludedProps": [
